@@ -4,6 +4,8 @@
 
 I build web interfaces and write firmware for connected devices. I’m based in Iligan City, Philippines.
 
+[Portfolio](https://fwp-portfolio.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/francis-wayne-preagido-a161352a0/)
+
 ## Languages
 
 JavaScript · Python · C++ · SQL
