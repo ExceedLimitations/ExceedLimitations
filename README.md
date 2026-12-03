@@ -1,22 +1,13 @@
-![Wayne Francis (@ExceedLimitations). Pixel-art electronics workbench at sunset.](./workbench.png)
+[![Wayne Francis — Web and IoT Developer. JavaScript, HTML, CSS, React, Node.js, and ESP32.](./profile-header.svg)](https://fwp-portfolio.netlify.app/)
 
-# Wayne Francis
+[![Portfolio](./portfolio-link.svg)](https://fwp-portfolio.netlify.app/) [![LinkedIn](./linkedin-link.svg)](https://www.linkedin.com/in/francis-wayne-preagido-a161352a0/)
 
-I build web interfaces and write firmware for connected devices. I’m based in Iligan City, Philippines.
+## About me
 
-[Portfolio](https://fwp-portfolio.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/francis-wayne-preagido-a161352a0/)
+- I’m Wayne Francis, a developer based in Iligan City, Philippines.
+- I build web interfaces and APIs for connected devices.
+- I write firmware for ESP32 boards and use MQTT to send sensor readings to the browser through a backend.
 
-## Languages
+---
 
-JavaScript · Python · C++ · SQL
-
-## Tech stack
-
-![JavaScript, React, Node.js, ESP32, MQTT, and PostgreSQL](./toolbox.svg)
-
-| Area | Technologies |
-| --- | --- |
-| Web interfaces | React, Vite, HTML, CSS |
-| APIs and live updates | Node.js, Express, Socket.IO |
-| Databases | PostgreSQL, Firebase Firestore |
-| Embedded systems | ESP32, Arduino, MQTT |
+<img src="./languages.svg" width="302" alt="Languages: JavaScript, Python, C++, and SQL." /> <img src="./stack.svg" width="410" alt="Tech stack. Frontend: React, Vite, HTML, CSS. Backend: Node.js, Express, Socket.IO. Data: PostgreSQL, Firebase Firestore. Embedded: ESP32, Arduino, MQTT." />
