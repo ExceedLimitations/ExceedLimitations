@@ -1,21 +1,20 @@
-![Wayne Francis (@ExceedLimitations). A calico cat watches a smart feeder dispense food on a pixel-art electronics bench.](./workbench.png)
+![Wayne Francis (@ExceedLimitations). Pixel-art electronics workbench at sunset.](./workbench.png)
 
-# Hey, I’m Wayne 👋
+# Wayne Francis
 
-I build web apps that connect to hardware in Iligan City, Philippines. Sometimes that means turning a sensor reading into a chart. Sometimes it means getting the right amount of kibble into a bowl.
+I build web interfaces and write firmware for connected devices. I’m based in Iligan City, Philippines.
 
-## 🐾 On my workbench
+## Languages
 
-**[PawCare](https://github.com/ExceedLimitations/PawCare) · Smart pet feeder**  
-Pick a portion in the React dashboard and an ESP32 opens the hopper. A load cell measures how much food reaches the bowl. You can also schedule meals and see when each portion was dispensed.
+JavaScript · Python · C++ · SQL
 
-**[OptiFeed](https://github.com/ExceedLimitations/Optifeed) · Pellet measurement**  
-View sensor readings, explore measurement charts, and open reports in the browser. A Node.js backend connects the dashboard to PostgreSQL.
+## Tech stack
 
-## 🧰 Tools I use
+![JavaScript, React, Node.js, ESP32, MQTT, and PostgreSQL](./toolbox.svg)
 
-![Six tools from my projects: JavaScript, React, Node.js, ESP32, MQTT, and PostgreSQL.](./toolbox.svg)
-
-In PawCare, the ESP32 sends food-level readings over MQTT. The server passes them to the dashboard through Socket.IO, so the gauge updates while you watch.
-
-[Browse my repositories →](https://github.com/ExceedLimitations?tab=repositories)
+| Area | Technologies |
+| --- | --- |
+| Web interfaces | React, Vite, HTML, CSS |
+| APIs and live updates | Node.js, Express, Socket.IO |
+| Databases | PostgreSQL, Firebase Firestore |
+| Embedded systems | ESP32, Arduino, MQTT |
