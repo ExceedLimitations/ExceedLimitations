@@ -1,6 +1,6 @@
 [![Wayne Francis — Web and IoT Developer. JavaScript, HTML, CSS, React, Node.js, and ESP32. Portfolio: fwp-portfolio.netlify.app. Email: franciswaynepreagido@gmail.com.](./profile-header.svg)](https://fwp-portfolio.netlify.app/)
 
-[![Portfolio](./portfolio-link.svg)](https://fwp-portfolio.netlify.app/) [![LinkedIn](./linkedin-link.svg)](https://www.linkedin.com/in/francis-wayne-preagido-a161352a0/) [![Email](./email-link.svg)](mailto:franciswaynepreagido@gmail.com)
+[![Portfolio](./portfolio-link.svg)](https://fwp-portfolio.netlify.app/) [![LinkedIn](./linkedin-link.svg)](https://www.linkedin.com/in/francis-wayne-preagido-a161352a0/)
 
 ## About me
 
