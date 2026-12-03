@@ -10,7 +10,7 @@
 
 ---
 
-<img src="./languages.svg" width="302" alt="Languages: JavaScript, Python, C++, and SQL." /> <img src="./stack.svg" width="410" alt="Tech stack. Frontend: React, Vite, HTML, CSS. Backend: Node.js, Express, Socket.IO. Data: PostgreSQL, Firebase Firestore. Embedded: ESP32, Arduino, MQTT." />
+<img src="./portfolio-languages.svg" width="302" alt="Languages: C, C++, Structured Text (CODESYS), JavaScript, TypeScript, HTML, CSS, Java, Kotlin, Dart, Python, GNU Octave, MATLAB, SQL." /> <img src="./stack.svg" width="410" alt="Tech stack. Frontend: React, Vite, HTML, CSS. Backend: Node.js, Express, Socket.IO. Data: PostgreSQL, Firebase Firestore. Embedded: ESP32, Arduino, MQTT." />
 
 ## GitHub activity
 

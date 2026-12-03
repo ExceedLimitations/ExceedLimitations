@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="302" height="157" viewBox="0 0 302 157" role="img" aria-labelledby="languages-title">
+  <title id="languages-title">Languages: C, C++, Structured Text (CODESYS), JavaScript, TypeScript, HTML, CSS, Java, Kotlin, Dart, Python, GNU Octave, MATLAB, SQL</title>
+  <rect x=".5" y=".5" width="301" height="156" rx="5" fill="#191d26" stroke="#3f4856"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="19" y="31" font-size="20" font-weight="650" fill="#a7bef9">Languages</text>
+    <path d="M19 45h261" stroke="#343e4d"/>
+    <rect x="19" y="60" width="7" height="7" rx="2" fill="#79b2da"/>
+    <text x="34" y="68" font-size="14.5" font-weight="500" fill="#f0f2f5">C · C++ · Structured Text (CODESYS)</text>
+    <rect x="19" y="84" width="7" height="7" rx="2" fill="#f7df58"/>
+    <text x="34" y="92" font-size="14.5" font-weight="500" fill="#f0f2f5">JavaScript · TypeScript · HTML · CSS</text>
+    <rect x="19" y="108" width="7" height="7" rx="2" fill="#ac92d8"/>
+    <text x="34" y="116" font-size="14.5" font-weight="500" fill="#f0f2f5">Java · Kotlin · Dart</text>
+    <rect x="19" y="132" width="7" height="7" rx="2" fill="#6dd7c1"/>
+    <text x="34" y="140" font-size="14.5" font-weight="500" fill="#f0f2f5">Python · GNU Octave · MATLAB · SQL</text>
+  </g>
+</svg>
